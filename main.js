@@ -34,14 +34,14 @@
 // ✅ Har bir vaqtni sekundga aylantiramiz
 
 // 1-vaqt (masalan: 1 soat, 2 minut, 30 sekund)
-let h1 = 1,
-  m1 = 2,
-  s1 = 30;
+//let h1 = 1,
+//m1 = 2,
+//s1 = 30;
 
 // 2-vaqt (masalan: 1 soat, 5 minut, 0 sekund)
-let h2 = 1,
-  m2 = 5,
-  s2 = 0;
+//let h2 = 1,
+//m2 = 5,
+//s2 = 0;
 
 // Hammasini sekundga aylantiramiz:
 //let jami_sekund1 = h1 * 3600 + m1 * 60 + s1;
@@ -56,10 +56,10 @@ let h2 = 1,
 
 // sizda bitta musbat son bor siz uning 17% qiymatni nechaga teng ekanligini console ga chiqaring
 
-let son = 200; // Ixtiyoriy musbat son
-let natija = son * 0.17;
+//let son = 200; // Ixtiyoriy musbat son
+//let natija = son * 0.17;
 
-console.log(natija);
+//console.log(natija);
 
 //============================================================================
 
@@ -81,3 +81,7 @@ console.log(natija);
 
 // if ishlatmasdan
 // "yes" yoki "no" chiqaring
+let n = 15;
+let natija = (n % 3 === 0 && "yes") || "no";
+
+console.log(natija);
